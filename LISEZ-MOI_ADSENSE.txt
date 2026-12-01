@@ -1,0 +1,15 @@
+CAVORYNTH FINANCE — VERSION ACADÉMIE 600
+
+Le fichier index.html est la version actualisée du site CAVORYNTH FINANCE.
+La modification porte sur l'interface de l'Académie et son catalogue de 600 leçons.
+Les autres sections du site source ont été conservées.
+
+Avant mise en ligne :
+1. Vérifiez le site sur téléphone et ordinateur.
+2. Ajoutez une adresse de contact réelle dans contact.html.
+3. Remplacez le texte provisoire de ads.txt.template par la ligne exacte fournie dans AdSense, puis renommez-le ads.txt.
+4. Vérifiez que privacy.html décrit exactement les outils, cookies, statistiques et services réellement activés.
+5. Configurez une solution de consentement adaptée aux régions et aux technologies utilisées lorsque cela est requis.
+6. Ajoutez le code publicitaire uniquement depuis votre compte AdSense.
+
+L'approbation AdSense n'est jamais garantie par un changement de design ou l'ajout de pages. Google examine l'ensemble du site, son contenu original, sa navigation, sa conformité et les informations du compte.
