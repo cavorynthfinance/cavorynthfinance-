@@ -623,7 +623,16 @@ function academyCopy(item){
  `Metòd travay: 1) poze yon kesyon ki klè ; 2) ranmase done ou ka verifye ; 3) ekri sipozisyon yo ; 4) aplike metòd la ; 5) refè kalkil la ; 6) note limit ak ensètitid yo.`,
  `Ou konprann etap sa a si ou kapab esplike konsèp la ak pwòp mo pa ou, dekri yon egzanp imajinè, idantifye frè ki ka genyen epi site prensipal risk yo.`
  ]};
- return {topic,stage,objective:copy[0],detail:copy[1],example:copy[4],strategy:copy[8],risk:copy[7],takeaway:copy[9]};
+ const localizedCopy=copy[academyLanguage]||copy.fr;
+ return {
+  topic,stage,
+  objective:localizedCopy[0],
+  detail:localizedCopy[1],
+  example:localizedCopy[4],
+  strategy:localizedCopy[8],
+  risk:localizedCopy[7],
+  takeaway:localizedCopy[9]
+ };
 }
 function renderAcademy(){
  const anchor=document.getElementById("lessonResults");
@@ -873,6 +882,7 @@ function platformTranslateAttribute(el,attr,dict){
 function setPlatformLanguage(lang){
  if(!platformI18n[lang])lang="fr";
  academyLanguage=lang;
+ try{localStorage.setItem("cavorynthLanguage",lang)}catch(e){}
  ["langBtn","academyLang","settingsLang"].forEach(id=>{const el=document.getElementById(id);if(el)el.value=lang});
  document.documentElement.lang=lang;
  const dict=platformI18n[lang]||{};
@@ -898,7 +908,9 @@ function setPlatformLanguage(lang){
 }
 $("#langBtn").addEventListener("change",e=>setPlatformLanguage(e.target.value));
 $("#settingsLang").addEventListener("change",e=>setPlatformLanguage(e.target.value));
-setPlatformLanguage("fr");
+let savedPlatformLanguage="fr";
+try{savedPlatformLanguage=localStorage.getItem("cavorynthLanguage")||"fr"}catch(e){}
+setPlatformLanguage(savedPlatformLanguage);
 
 
 // Compact header control for the existing learning-path filters.
