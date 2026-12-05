@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cavorynthfinance.github.io/cavorynthfinance-/sitemap.xml
+Sitemap: https://cavorynthfinance.github.io/robots.txt
